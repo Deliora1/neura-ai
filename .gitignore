@@ -1,0 +1,29 @@
+# Environment variables — NEVER push these
+.env
+.env.local
+.env.development
+.env.production
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+client/dist/
+client/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploaded files (local dev only)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# VS Code settings
+.vscode/
